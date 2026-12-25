@@ -27,9 +27,9 @@ svy_99 <- read_dta("04552-0001-Data.dta") |>
          resp_var = str_to_sentence(v2a) |> fct_recode(Neither = "The same"),
          age = case_when(
            v117 %in% 97:99 ~ NA,
-           v117 >= 50 ~ "> 50",
+           v117 >= 50 ~ "≥ 50",
            .default = "< 50"
-         ) |> factor(levels = c("< 50", "> 50")),
+         ) |> factor(levels = c("< 50", "≥ 50")),
          gender = str_to_title(gender) |> factor(levels = c("Male", "Female")),
          race = case_when(
            v120 == "WHITE" ~ "White",
@@ -70,7 +70,7 @@ svy_24 <- read_dta("NationalFirearms2024_Client.dta") |>
   mutate(overall = "Overall",
          resp_var = as_factor(q4_b_7) |>
            fct_recode(Neither = "Neither more nor less safe"),
-         age = factor(ppage >= 50, labels = c("< 50", "> 50")),
+         age = factor(ppage >= 50, labels = c("< 50", "≥ 50")),
          gender = as_factor(ppgender) |> fct_drop(),
          race_full = as_factor(ppethm) |>
            fct_collapse("Other Non-Hispanic (incl 2+ races)" = c("Other, Non-Hispanic", "2+ Races, Non-Hispanic")) |>
