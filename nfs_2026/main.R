@@ -1,5 +1,5 @@
-# Reproduces Table 1 and Figure 1 of "Perceptions of Safety in a Heavily Armed
-# America: A Quarter-Century of Change in Attitudes Toward Community Firearms."
+# Reproduces Table 1 and Figure 1 of "Perceptions of Safety: A Quarter-Century 
+# of Change in Attitudes Toward Community Firearms."
 #
 # Requires two files in the working directory:
 #   04552-0001-Data.dta              1999 NFS (ICPSR 4552)
